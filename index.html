@@ -227,7 +227,6 @@ window.SECTIONS = {"scope": {"mr": "स्वरूप व व्याप्त
     app.innerHTML =
       '<div class="card">' +
         '<div class="sectag">' + esc(sec[lang]) + '</div>' +
-        '<div class="qnum">' + T('Question ' + (state.idx+1) + ' of ' + state.order.length, 'प्रश्न ' + (state.idx+1) + ' / ' + state.order.length) + '</div>' +
         '<p class="qmr">' + esc(lang === 'en' ? q.en : q.mr) + '</p>' +
         listHtml +
         '<div class="opts" id="opts">' + optsHtml + '</div>' +
