@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1f4e79">
+<meta name="robots" content="noindex">
+<title>मूलभूत हक्क · Fundamental Rights — MPSC PYQ Quiz</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231f4e79'/%3E%3Ctext x='32' y='45' font-size='36' text-anchor='middle' fill='%23fff' font-family='sans-serif'%3E%E0%A4%AE%3C/text%3E%3C/svg%3E">
+<style>
+:root{
+  --bg:#f4f5f7; --card:#ffffff; --ink:#15181d; --muted:#5d6572; --line:#e2e5ea;
+  --brand:#1f4e79; --brand-soft:#e8f0f7;
+  --ok:#1a7f45; --ok-bg:#e6f5ec; --ok-line:#1a7f45;
+  --bad:#b3261e; --bad-bg:#fdecea; --bad-line:#b3261e;
+  --radius:16px;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0}
+body{
+  background:var(--bg); color:var(--ink);
+  font-family:"Noto Sans Devanagari","Nirmala UI","Mangal",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  font-size:17px; line-height:1.55;
+  -webkit-text-size-adjust:100%;
+  padding:0 0 env(safe-area-inset-bottom);
+}
+.wrap{max-width:560px;margin:0 auto;padding:0 14px 28px}
+header.top{position:sticky;top:0;z-index:5;background:var(--bg);
+  border-bottom:1px solid var(--line);padding:10px 0 8px;margin-bottom:14px}
+.hrow{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin-bottom:8px}
+.htitle{font-size:15px;font-weight:700;color:var(--brand);letter-spacing:.01em}
+.hcount{font-size:14px;color:var(--muted);font-variant-numeric:tabular-nums}
+.bar{height:8px;border-radius:99px;background:#dfe3e9;overflow:hidden}
+.bar>i{display:block;height:100%;width:0;border-radius:99px;background:var(--brand);transition:width .25s ease}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px 16px;box-shadow:0 1px 2px rgba(16,24,40,.04)}
+.sectag{display:inline-block;font-size:12.5px;color:var(--brand);background:var(--brand-soft);border-radius:99px;padding:3px 10px;margin-bottom:12px;line-height:1.5}
+.qnum{font-size:13px;color:var(--muted);margin-bottom:6px}
+.qmr{font-size:19px;line-height:1.6;font-weight:600;margin:0 0 10px}
+.qen{font-size:15px;line-height:1.55;color:var(--muted);margin:0 0 4px}
+ul.list{margin:12px 0 4px;padding:0 0 0 2px;list-style:none}
+ul.list li{font-size:15.5px;line-height:1.6;padding:6px 0 6px 12px;border-left:3px solid var(--line);margin-bottom:6px}
+.opts{display:flex;flex-direction:column;gap:10px;margin-top:16px}
+.opt{display:flex;align-items:flex-start;gap:12px;width:100%;text-align:left;
+  background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:14px 14px;
+  font:inherit;color:inherit;cursor:pointer;min-height:58px;transition:border-color .12s,background .12s,transform .06s}
+.opt:active{transform:scale(.995)}
+.opt .ltr{flex:0 0 30px;height:30px;border-radius:50%;background:#eef1f5;color:var(--brand);
+  display:flex;align-items:center;justify-content:center;font-weight:700;font-size:15px;margin-top:1px}
+.opt .txt{flex:1;min-width:0}
+.opt .omr{display:block;font-size:16.5px;line-height:1.5;font-weight:500}
+.opt .oen{display:block;font-size:14px;line-height:1.45;color:var(--muted);margin-top:2px}
+.opt .mark{flex:0 0 22px;font-size:18px;font-weight:700;text-align:center;margin-top:3px}
+.opts.locked .opt{cursor:default}
+.opts.locked .opt:active{transform:none}
+.opt.correct{border-color:var(--ok-line);background:var(--ok-bg)}
+.opt.correct .ltr{background:var(--ok);color:#fff}
+.opt.correct .mark{color:var(--ok)}
+.opt.wrong{border-color:var(--bad-line);background:var(--bad-bg)}
+.opt.wrong .ltr{background:var(--bad);color:#fff}
+.opt.wrong .mark{color:var(--bad)}
+.opts.locked .opt:not(.correct):not(.wrong){opacity:.62}
+.fb{margin-top:16px;border-radius:14px;padding:14px;border:1px solid var(--line);background:#fafbfc}
+.fb.right{border-color:#bfe3cd;background:var(--ok-bg)}
+.fb.wrong{border-color:#f3c9c5;background:var(--bad-bg)}
+.fbhead{display:flex;align-items:center;gap:8px;font-weight:700;font-size:16.5px;margin-bottom:8px}
+.fb.right .fbhead{color:var(--ok)}
+.fb.wrong .fbhead{color:var(--bad)}
+.ansline{font-size:15.5px;font-weight:600;margin:0 0 8px}
+.solmr{font-size:15.5px;line-height:1.6;margin:0 0 6px}
+.solen{font-size:14px;line-height:1.5;color:var(--muted);margin:0 0 10px}
+.src{font-size:12.5px;line-height:1.5;color:var(--muted);border-top:1px dashed var(--line);padding-top:9px;margin:0}
+.btn{display:block;width:100%;border:0;border-radius:14px;padding:16px;font:inherit;font-size:17px;font-weight:700;
+  background:var(--brand);color:#fff;cursor:pointer;min-height:56px;margin-top:14px}
+.btn:active{opacity:.9}
+.btn.ghost{background:#fff;color:var(--brand);border:1.5px solid var(--brand)}
+.btn.soft{background:#fff;color:var(--ink);border:1.5px solid var(--line);font-weight:600}
+.btnrow{display:flex;flex-direction:column;gap:10px;margin-top:8px}
+.score{text-align:center;padding:8px 0 4px}
+.score .big{font-size:46px;font-weight:800;letter-spacing:-.02em;line-height:1.1;font-variant-numeric:tabular-nums}
+.score .of{font-size:18px;color:var(--muted);font-weight:600}
+.score .msg{margin:10px 0 0;font-size:16px;color:var(--ink)}
+.score .pct{font-size:14px;color:var(--muted);margin-top:2px}
+h2.h{font-size:17px;margin:22px 0 10px}
+.rev{border:1px solid var(--line);border-radius:14px;padding:14px;background:#fff;margin-bottom:10px}
+.rev .rq{font-size:15.5px;font-weight:600;margin:0 0 8px;line-height:1.55}
+.rev .rr{font-size:14px;line-height:1.5;margin:0 0 4px}
+.rev .rr.you{color:var(--bad)}
+.rev .rr.good{color:var(--ok);font-weight:600}
+.rev .rs{font-size:14px;color:var(--muted);line-height:1.55;margin:8px 0 0}
+.rev .rsrc{font-size:12px;color:var(--muted);margin:8px 0 0;border-top:1px dashed var(--line);padding-top:7px}
+.hist{list-style:none;margin:0;padding:0}
+.hist li{display:flex;justify-content:space-between;gap:10px;font-size:14px;padding:9px 2px;border-bottom:1px solid var(--line)}
+.hist li:last-child{border-bottom:0}
+.hist .hs{font-weight:700;font-variant-numeric:tabular-nums}
+.hist .hm{color:var(--muted);font-size:13px}
+.note{font-size:12.5px;color:var(--muted);text-align:center;margin:18px 0 0;line-height:1.6}
+.intro{font-size:15px;color:var(--muted);margin:0 0 12px;line-height:1.6}
+.hide{display:none}
+@media (min-width:520px){ .qmr{font-size:20px} }
+
+</style>
+</head>
+<body>
+<header class="top hide" id="head">
+  <div class="wrap" style="padding-bottom:0">
+    <div class="hrow">
+      <span class="htitle">मूलभूत हक्क · Fundamental Rights</span>
+      <span class="hcount" id="hcount">प्रश्न 1 / 11</span>
+    </div>
+    <div class="bar"><i id="barfill"></i></div>
+  </div>
+</header>
+<main class="wrap" id="app"></main>
+<script>
+window.QUESTIONS = [{"sec":"विभाग 1 · स्वरूप व व्याप्ती","mr":"खालीलपैकी कोणती जोडी बरोबर जुळत नाही ?","en":"Which of the following pairs is not correctly matched?","opts":[["समानतेचा अधिकार — अनुच्छेद 14 ते 18","Right to Equality – Article 14 to 18"],["शोषणाविरुद्धचा अधिकार — अनुच्छेद 20 ते 22","Right against Exploitation – Article 20 to 22"],["धार्मिक स्वातंत्र्याचा अधिकार — अनुच्छेद 25 ते 28","Right to Religious Freedom – Article 25 to 28"],["सांस्कृतिक आणि शैक्षणिक अधिकार — अनुच्छेद 29 ते 30","Cultural and Educational Rights – Article 29 to 30"]],"ans":1,"solMr":"शोषणाविरुद्धचा अधिकार कलम 23–24 मध्ये आहे. कलम 20–22 हा स्वातंत्र्याचा अधिकार आहे.","solEn":"Right against Exploitation = Articles 23–24; Articles 20–22 belong to the Right to Freedom.","src":"MPSC Group C पूर्व परीक्षा 2025 (11 जानेवारी 2026), प्र. 54"},{"sec":"विभाग 1 · स्वरूप व व्याप्ती","mr":"केंद्र सरकारने 44 व्या घटनादुरुस्तीद्वारे ______ संविधानाच्या तिसऱ्या भागातून म्हणजेच मूलभूत हक्काच्या यादीतून वगळला.","en":"The Central Government took out the ______ from Part III of the Constitution, i.e. from the list of fundamental rights, by the 44th Constitutional Amendment.","opts":[["समतेचा हक्क","Right to Equality"],["स्वातंत्र्याचा हक्क","Right to Freedom"],["संपत्तीचा हक्क","Right to Property"],["धार्मिक स्वातंत्र्याचा हक्क","Right to Freedom of Religion"]],"ans":2,"solMr":"44 व्या घटनादुरुस्तीने (1978) संपत्तीचा हक्क भाग 3 मधून काढला; आता तो कलम 300A (भाग 12) अंतर्गत फक्त कायदेशीर हक्क आहे.","solEn":"The 44th Amendment (1978) removed the Right to Property from Part III; it is now only a legal right under Article 300A.","src":"MPSC Group C पूर्व परीक्षा 2025 (11 जानेवारी 2026), प्र. 58"},{"sec":"विभाग 1 · स्वरूप व व्याप्ती","mr":"कोणती जोडी अयोग्यरित्या जुळवलेली आहे/त ?","list":["अ. भेदभाव करण्यास मनाई — कलम 15","ब. संमेलनाचा हक्क — कलम 19","क. जीवित संरक्षणाचा अधिकार — कलम 20","ड. घटनात्मक उपायाचा अधिकार — कलम 32"],"en":"Which pair is/are incorrectly matched? a. Prohibition of discrimination – Article 15 b. Right to Association – Article 19 c. Right to Protection of Life – Article 20 d. Right to Constitutional Remedies – Article 32","opts":[["अ फक्त","a only"],["ब आणि क फक्त","b and c only"],["क फक्त","c only"],["ड फक्त","d only"]],"ans":2,"solMr":"जीवित व वैयक्तिक स्वातंत्र्याचा अधिकार कलम 21 मध्ये आहे; कलम 20 हे अपराधाबद्दल दोषसिद्धीविरुद्धचे संरक्षण आहे (ex post facto, दुहेरी शिक्षा, स्वतःविरुद्ध साक्ष).","solEn":"Right to life and personal liberty is Article 21; Article 20 protects against conviction for offences.","src":"MPSC Group B & C पूर्व परीक्षा 2023 (30 एप्रिल 2023), प्र. 64"},{"sec":"विभाग 1 · स्वरूप व व्याप्ती","mr":"खालीलपैकी कोणती जोडी बरोबर जुळलेली नाही? (मूळ प्रश्न इंग्रजीत; मराठी भावार्थ)","en":"Which of the following pairs is not correctly matched?","opts":[["शोषणाविरुद्धचा अधिकार – कलम 23 ते 24","Right against exploitation – Article 23 to 24"],["घटनात्मक उपायांचा अधिकार – कलम 32 ते 35","Right to constitutional remedies – Article 32 to 35"],["धार्मिक स्वातंत्र्याचा अधिकार – कलम 19 ते 22","Right to Freedom of religion – Article 19 to 22"],["सांस्कृतिक व शैक्षणिक अधिकार – कलम 29 ते 30","Cultural and educational Rights – Article 29 to 30"]],"ans":2,"solMr":"धार्मिक स्वातंत्र्याचा अधिकार कलम 25–28 आहे; कलम 19–22 हा स्वातंत्र्याचा अधिकार आहे.","solEn":"Freedom of religion = Articles 25–28; Articles 19–22 are the Right to Freedom.","src":"MPSC Group C मुख्य परीक्षा 2023 (17 डिसेंबर 2023), पेपर 2"},{"sec":"विभाग 2 · समतेचा अधिकार (कलम 14–18)","mr":"यादी–1 (भारतीय राज्यघटनेचे कलम) आणि यादी–2 (तरतुदी) मधील योग्य जोड्या जुळवा.","en":"Match List-1 (Articles of the Constitution of India) with List-2 (Provisions) and select the correct answer using the code given below the List.","list":["(a) कलम 14 — (i) राज्य, धर्म, वंश, जात, लिंग, जन्मस्थान किंवा त्यापैकी कोणत्याही कारणावरून नागरिकांमध्ये भेदभाव करणार नाही.","(b) कलम 15 — (ii) राज्यातील कोणत्याही पदावर नोकरी किंवा नियुक्ती या बाबतीत सर्व नागरिकांसाठी समान संधी असेल.","(c) कलम 16 — (iii) अस्पृश्यतेचा अंत आणि कोणत्याही स्वरूपात ती प्रथा पाळण्यास बंदी.","(d) कलम 17 — (iv) राज्य भारतातील कोणत्याही व्यक्तीला कायद्यासमोर समानता आणि कायद्याचे समान संरक्षण नाकारणार नाही."],"opts":[["(a)-(ii), (b)-(iii), (c)-(iv), (d)-(i)",""],["(a)-(iv), (b)-(iii), (c)-(ii), (d)-(i)",""],["(a)-(iv), (b)-(i), (c)-(ii), (d)-(iii)",""],["(a)-(iii), (b)-(ii), (c)-(i), (d)-(iv)",""]],"ans":2,"solMr":"(a) कलम 14 → (iv) कायद्यासमोर समानता; (b) कलम 15 → (i) भेदभावास बंदी; (c) कलम 16 → (ii) सार्वजनिक नोकरीत समान संधी; (d) कलम 17 → (iii) अस्पृश्यता निर्मूलन.","solEn":"Article 14 – equality before law; 15 – no discrimination; 16 – equality of opportunity in public employment; 17 – abolition of untouchability.","src":"MPSC Group C पूर्व परीक्षा 2024 (1 जून 2025), प्र. 59"},{"sec":"विभाग 3 · स्वातंत्र्याचा अधिकार (कलम 19–22)","mr":"सर्वोच्च न्यायालयाने 12 सप्टेंबर 2025 मध्ये घर खरेदी करणाऱ्यांच्या हिताचे रक्षण करण्याच्या उद्देशाने महत्त्वपूर्ण निर्णय देताना “आवासाचा अधिकाराला” संविधानाच्या कुठल्या अनुच्छेदानुसार मूलभूत अधिकार म्हणून घोषित केले आहे ?","en":"The Supreme Court, in a landmark decision of 12 September 2025 protecting home buyers, declared the “Right to Housing” a fundamental right under which Article?","opts":[["अनुच्छेद 19","Article 19"],["अनुच्छेद 21","Article 21"],["अनुच्छेद 20","Article 20"],["अनुच्छेद 32","Article 32"]],"ans":1,"solMr":"आवासाचा अधिकार कलम 21 (जीवन व वैयक्तिक स्वातंत्र्य) अंतर्गत मूलभूत हक्क म्हणून वाचला जातो.","solEn":"The right to housing is read into Article 21 — the right to life and personal liberty.","src":"MPSC Group C पूर्व परीक्षा 2025 (11 जानेवारी 2026), प्र. 40"},{"sec":"विभाग 3 · स्वातंत्र्याचा अधिकार (कलम 19–22)","mr":"खालीलपैकी कोणत्या घटनादुरुस्तीनुसार देशाचे सार्वभौमत्व आणि एकात्मता यांच्या रक्षणासाठी नागरिकांच्या मूलभूत हक्कांवर बंधने घालण्यात आली ?","en":"Which of the following amendments imposed restrictions on the Fundamental Rights of citizens to protect the sovereignty and integrity of the country?","opts":[["14 वी घटनादुरुस्ती","14th Amendment"],["16 वी घटनादुरुस्ती","16th Amendment"],["24 वी घटनादुरुस्ती","24th Amendment"],["39 वी घटनादुरुस्ती","39th Amendment"]],"ans":1,"solMr":"16 व्या घटनादुरुस्तीने (1963) कलम 19 मधील स्वातंत्र्यांवर “सार्वभौमत्व व एकात्मता” या कारणासाठी वाजवी बंधने घालण्याची तरतूद केली.","solEn":"The 16th Amendment (1963) added “sovereignty and integrity of India” as a ground of reasonable restriction on the freedoms in Article 19.","src":"MPSC Group C पूर्व परीक्षा 2022 (5 नोव्हेंबर 2022), प्र. 16"},{"sec":"विभाग 4 · घटनात्मक उपाय व रिट (कलम 32–35)","mr":"भारतीय राज्यघटनेचे जनक डॉ. बी.आर. आंबेडकरांनी कोणत्या कलमाला ‘भारतीय राज्यघटनेचे हृदय आणि आत्मा’ म्हणून घोषित केले?","en":"The Father of the Indian Constitution, Dr. B.R. Ambedkar, declared which Article as the “Heart and Soul of the Indian Constitution”?","opts":[["कलम 31","Article 31"],["कलम 32","Article 32"],["कलम 33","Article 33"],["कलम 34","Article 34"]],"ans":1,"solMr":"कलम 32 हा घटनात्मक उपायांचा अधिकार; डॉ. आंबेडकरांनी त्याला “हृदय व आत्मा” म्हटले.","solEn":"Article 32 — the right to constitutional remedies — was called the heart and soul of the Constitution.","src":"MPSC Group C पूर्व परीक्षा 2024 (1 जून 2025), प्र. 52"},{"sec":"विभाग 4 · घटनात्मक उपाय व रिट (कलम 32–35)","mr":"डॉ. बी.आर. आंबेडकरांनी संविधानाच्या कोणत्या कलमास भारतीय संविधानाचा आत्मा मानले आहे ?","en":"According to Dr. B.R. Ambedkar, which Article is the soul of the Indian Constitution?","opts":[["कलम 19","Article 19"],["कलम 21","Article 21"],["कलम 51","Article 51"],["कलम 32","Article 32"]],"ans":3,"solMr":"कलम 32 — सर्वोच्च न्यायालयात मूलभूत हक्कांच्या अंमलबजावणीसाठी जाण्याचा अधिकार.","solEn":"Article 32 — the right to move the Supreme Court for enforcement of fundamental rights.","src":"MPSC Group C पूर्व परीक्षा 2018 (10 जून 2018), प्र. 92"},{"sec":"विभाग 4 · घटनात्मक उपाय व रिट (कलम 32–35)","mr":"भारतीय राज्यघटनेच्या अनुच्छेद-32 अन्वये खालीलपैकी कोणत्या प्रकारच्या आदेशाची तरतूद सुस्पष्टपणे केलेली नाही ?","en":"Which of the following writs is not specifically provided under Article 32 of the Constitution of India?","opts":[["निषेधाज्ञा","Injunction"],["प्रतिषेध","Prohibition"],["अधिकार-पृच्छा","Quo warranto"],["उत्प्रेक्षण","Certiorari"]],"ans":0,"solMr":"कलम 32 मध्ये पाच रिट आहेत — बंदी प्रत्यक्षीकरण, परमादेश, प्रतिषेध, अधिकार पृच्छा व उत्प्रेक्षण. निषेधाज्ञा (Injunction) ही रिट नाही; ती दिवाणी न्यायालयाचा आदेश आहे.","solEn":"Article 32 names five writs; an injunction is not one of them.","src":"MPSC Group C पूर्व परीक्षा 2019 (16 जून 2019), प्र. 23"},{"sec":"विभाग 4 · घटनात्मक उपाय व रिट (कलम 32–35)","mr":"खालील जोड्या जुळवा.","en":"Match the following.","list":["(a) बंदी प्रत्यक्षीकरण Habeas corpus — (i) खटला कनिष्ठ न्यायालयाकडून वरिष्ठ न्यायालयाकडे हस्तांतरित करणे","(b) परमादेश Mandamus — (ii) पदाची कायदेशीरता तपासणे","(c) अधिकार पृच्छा Quo warranto — (iii) अधिकाऱ्यास कार्य करण्याचा आदेश देणे","(d) उत्प्रेक्षण Certiorari — (iv) अटकेची कायदेशीरता तपासणे"],"opts":[["(a)-(iv), (b)-(ii), (c)-(i), (d)-(iii)",""],["(a)-(iv), (b)-(iii), (c)-(ii), (d)-(i)",""],["(a)-(ii), (b)-(i), (c)-(iii), (d)-(iv)",""],["(a)-(ii), (b)-(iii), (c)-(iv), (d)-(i)",""]],"ans":1,"solMr":"बंदी प्रत्यक्षीकरण → अटकेची कायदेशीरता; परमादेश → अधिकाऱ्यास कार्य करण्याचा आदेश; अधिकार पृच्छा → पदाची कायदेशीरता; उत्प्रेक्षण → खटला वरिष्ठ न्यायालयाकडे हस्तांतरित करणे.","solEn":"Habeas corpus – legality of arrest; mandamus – command to perform duty; quo warranto – legality of a post; certiorari – transfer of a case to a higher court.","src":"MPSC Group C पूर्व परीक्षा 2022 (5 नोव्हेंबर 2022), प्र. 21"}];
+</script>
+<script>
+(function(){
+  var Q = window.QUESTIONS || [];
+  var LTR = ['A','B','C','D'];
+  var HKEY = 'mpsc-fr-quiz-history-v1';
+  var app = document.getElementById('app');
+  var head = document.getElementById('head');
+  var barFill = document.getElementById('barfill');
+  var hcount = document.getElementById('hcount');
+
+  var state = { order: [], idx: 0, picked: [], mode: 'full' };
+
+  function esc(s){ return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
+
+  function loadHist(){
+    try { var h = JSON.parse(localStorage.getItem(HKEY) || '[]'); return Array.isArray(h) ? h : []; }
+    catch(e){ return []; }
+  }
+  function saveHist(h){
+    try { localStorage.setItem(HKEY, JSON.stringify(h.slice(0,5))); } catch(e){}
+  }
+  function addHist(entry){
+    var h = loadHist(); h.unshift(entry); saveHist(h);
+  }
+  function fmtDate(t){
+    try {
+      var d = new Date(t);
+      return d.toLocaleDateString('en-IN',{day:'2-digit',month:'short'}) + ', ' +
+             d.toLocaleTimeString('en-IN',{hour:'2-digit',minute:'2-digit'});
+    } catch(e){ return ''; }
+  }
+
+  function setHead(show, cur, total){
+    if (show){
+      head.classList.remove('hide');
+      hcount.textContent = 'प्रश्न ' + cur + ' / ' + total;
+      barFill.style.width = ((cur-1)/total*100) + '%';
+    } else {
+      head.classList.add('hide');
+      barFill.style.width = '0%';
+    }
+  }
+
+  /* ---------- start screen ---------- */
+  function renderStart(){
+    setHead(false);
+    var h = loadHist();
+    var histHtml = '';
+    if (h.length){
+      histHtml = '<h2 class="h">मागील प्रयत्न</h2><div class="card"><ul class="hist">' +
+        h.map(function(e){
+          var label = (e.mode === 'retry' ? 'पुन्हा (चुकलेले)' : 'संपूर्ण संच');
+          return '<li><span><span class="hs">' + e.score + '/' + e.total + '</span> <span class="hm">· ' + label + '</span></span>' +
+                 '<span class="hm">' + esc(fmtDate(e.t)) + '</span></li>';
+        }).join('') + '</ul></div>';
+    }
+    app.innerHTML =
+      '<div class="card">' +
+        '<div class="sectag">MPSC Group B &amp; C · पूर्व परीक्षा</div>' +
+        '<h1 class="qmr" style="margin-bottom:6px">मूलभूत हक्क</h1>' +
+        '<p class="qen" style="margin-bottom:12px">Fundamental Rights — खऱ्या पूर्वीच्या प्रश्नांचा संग्रह (PYQ)</p>' +
+        '<p class="intro">' + Q.length + ' पडताळणी केलेले प्रश्न · 4 विभाग. एका वेळी एक प्रश्न — पर्याय निवडा, लगेच उत्तर, स्पष्टीकरण व स्रोत दिसेल.</p>' +
+        '<button class="btn" id="start">सुरू करा</button>' +
+      '</div>' + histHtml +
+      '<p class="note">प्रश्न व उत्तरे MPSC अधिकृत प्रश्नपत्रिका व अंतिम उत्तरतालिकेवरून. हे संकलन MPSC शी संबंधित नाही.</p>';
+
+    document.getElementById('start').addEventListener('click', function(){ startFull(); });
+  }
+
+  /* ---------- quiz ---------- */
+  function startFull(){
+    state.order = Q.map(function(_, i){ return i; });
+    state.idx = 0; state.mode = 'full';
+    state.picked = state.order.map(function(){ return null; });
+    renderQuestion();
+  }
+  function startRetry(list){
+    if (!list.length) return;
+    state.order = list.slice();
+    state.idx = 0; state.mode = 'retry';
+    state.picked = state.order.map(function(){ return null; });
+    renderQuestion();
+  }
+
+  function renderQuestion(){
+    var qi = state.order[state.idx];
+    var q = Q[qi];
+    var n = state.order.length;
+    setHead(true, state.idx + 1, n);
+    window.scrollTo(0,0);
+
+    var listHtml = '';
+    if (q.list && q.list.length){
+      listHtml = '<ul class="list">' + q.list.map(function(l){ return '<li>' + esc(l) + '</li>'; }).join('') + '</ul>';
+    }
+    var optsHtml = q.opts.map(function(o, i){
+      return '<button class="opt" data-i="' + i + '" type="button">' +
+        '<span class="ltr">' + LTR[i] + '</span>' +
+        '<span class="txt"><span class="omr">' + esc(o[0]) + '</span>' +
+          (o[1] ? '<span class="oen">' + esc(o[1]) + '</span>' : '') +
+        '</span><span class="mark"></span></button>';
+    }).join('');
+
+    app.innerHTML =
+      '<div class="card">' +
+        '<div class="sectag">' + esc(q.sec) + '</div>' +
+        '<div class="qnum">प्रश्न ' + (state.idx + 1) + ' / ' + n + '</div>' +
+        '<p class="qmr">' + esc(q.mr) + '</p>' +
+        listHtml +
+        '<p class="qen">' + esc(q.en) + '</p>' +
+        '<div class="opts" id="opts">' + optsHtml + '</div>' +
+        '<div id="fbwrap"></div>' +
+      '</div>';
+
+    var opts = document.getElementById('opts');
+    opts.addEventListener('click', function(ev){
+      var btn = ev.target.closest('.opt');
+      if (!btn || opts.classList.contains('locked')) return;
+      pick(parseInt(btn.getAttribute('data-i'), 10));
+    });
+  }
+
+  function pick(i){
+    var qi = state.order[state.idx];
+    var q = Q[qi];
+    var opts = document.getElementById('opts');
+    if (!opts || opts.classList.contains('locked')) return;
+    opts.classList.add('locked');
+    state.picked[state.idx] = i;
+
+    var correct = q.ans;
+    Array.prototype.forEach.call(opts.querySelectorAll('.opt'), function(btn){
+      var bi = parseInt(btn.getAttribute('data-i'), 10);
+      var mark = btn.querySelector('.mark');
+      if (bi === correct){ btn.classList.add('correct'); mark.textContent = '✓'; }
+      else if (bi === i){ btn.classList.add('wrong'); mark.textContent = '✗'; }
+      btn.disabled = true;
+    });
+
+    var isRight = (i === correct);
+    barFill.style.width = ((state.idx + 1) / state.order.length * 100) + '%';
+
+    var last = (state.idx === state.order.length - 1);
+    var fb = document.createElement('div');
+    fb.className = 'fb ' + (isRight ? 'right' : 'wrong');
+    fb.innerHTML =
+      '<div class="fbhead">' + (isRight ? '✓ बरोबर' : '✗ चूक') + '</div>' +
+      '<p class="ansline">उत्तर: पर्याय ' + LTR[correct] + ' — ' + esc(q.opts[correct][0]) + '</p>' +
+      '<p class="solmr">' + esc(q.solMr) + '</p>' +
+      (q.solEn ? '<p class="solen">' + esc(q.solEn) + '</p>' : '') +
+      '<p class="src">स्रोत: ' + esc(q.src) + '</p>' +
+      '<button class="btn" id="next" type="button">' + (last ? 'निकाल पहा' : 'पुढील प्रश्न') + '</button>';
+    var wrap = document.getElementById('fbwrap');
+    wrap.appendChild(fb);
+    document.getElementById('next').addEventListener('click', next);
+    fb.scrollIntoView({behavior:'smooth', block:'nearest'});
+  }
+
+  function next(){
+    if (state.idx < state.order.length - 1){ state.idx++; renderQuestion(); }
+    else renderResult();
+  }
+
+  /* ---------- result ---------- */
+  function renderResult(){
+    setHead(false);
+    var total = state.order.length;
+    var score = 0, wrong = [];
+    state.order.forEach(function(qi, k){
+      if (state.picked[k] === Q[qi].ans) score++;
+      else wrong.push(qi);
+    });
+    addHist({t: Date.now(), score: score, total: total, mode: state.mode});
+    var pct = Math.round(score/total*100);
+    var msg;
+    if (score === total) msg = 'सर्व बरोबर. उत्तम!';
+    else if (pct >= 80) msg = 'छान! अजून थोडी उजळणी करा.';
+    else if (pct >= 50) msg = 'बरंय, पण स्पष्टीकरणं वाचून पुन्हा प्रयत्न करा.';
+    else msg = 'स्पष्टीकरणं वाचा आणि चुकलेले प्रश्न पुन्हा सोडवा.';
+
+    var revHtml = '';
+    if (wrong.length){
+      revHtml = '<h2 class="h">चुकलेले प्रश्न (' + wrong.length + ')</h2>' +
+        wrong.map(function(qi){
+          var q = Q[qi];
+          var k = state.order.indexOf(qi);
+          var yours = state.picked[k];
+          return '<div class="rev">' +
+            '<p class="rq">' + esc(q.mr) + '</p>' +
+            (yours === null || yours === undefined ? '' : '<p class="rr you">तुमचे उत्तर: ' + LTR[yours] + ' — ' + esc(q.opts[yours][0]) + '</p>') +
+            '<p class="rr good">बरोबर उत्तर: ' + LTR[q.ans] + ' — ' + esc(q.opts[q.ans][0]) + '</p>' +
+            '<p class="rs">' + esc(q.solMr) + '</p>' +
+            (q.solEn ? '<p class="rs">' + esc(q.solEn) + '</p>' : '') +
+            '<p class="rsrc">स्रोत: ' + esc(q.src) + '</p>' +
+          '</div>';
+        }).join('');
+    }
+
+    var btns = '<div class="btnrow">';
+    if (wrong.length) btns += '<button class="btn" id="retrywrong" type="button">फक्त चुकलेले प्रश्न पुन्हा (' + wrong.length + ')</button>';
+    btns += '<button class="btn ghost" id="retryall" type="button">सर्व ' + Q.length + ' प्रश्न पुन्हा</button>' +
+            '<button class="btn soft" id="home" type="button">मुख्य पान</button></div>';
+
+    app.innerHTML =
+      '<div class="card"><div class="score">' +
+        '<div class="big">' + score + '<span class="of"> / ' + total + '</span></div>' +
+        '<div class="pct">' + pct + '%</div>' +
+        '<p class="msg">' + msg + '</p>' +
+      '</div>' + btns + '</div>' + revHtml;
+
+    if (wrong.length) document.getElementById('retrywrong').addEventListener('click', function(){ startRetry(wrong); });
+    document.getElementById('retryall').addEventListener('click', function(){ startFull(); });
+    document.getElementById('home').addEventListener('click', renderStart);
+    window.scrollTo(0,0);
+  }
+
+  renderStart();
+})();
+
+</script>
+</body>
+</html>
